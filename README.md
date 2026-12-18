@@ -1,3 +1,23 @@
+<div align="center">
+
+# 🪦 This repository has been archived
+
+![Status](https://img.shields.io/badge/STATUS-ARCHIVED-d73a49?style=for-the-badge)
+![Maintained](https://img.shields.io/badge/MAINTAINED-NO-b31d28?style=for-the-badge)
+![Mode](https://img.shields.io/badge/MODE-READ--ONLY-f66a0a?style=for-the-badge)
+
+**🚧 No further development · No support · No security fixes 🚧**
+
+</div>
+
+> [!CAUTION]
+> **This project is no longer maintained.**
+> The repository is read-only: issues, pull requests and releases are closed.
+> The code stays available for reference, but use it at your own risk.
+
+---
+
+
 # POC of Web Elements
 
 ## Introduction
